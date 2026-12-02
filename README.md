@@ -15,7 +15,7 @@ A responsive personal library web application built for [The Odin Project](https
 - Vanilla JavaScript (Object Constructors, Prototypes, `crypto.randomUUID()`, DOM Manipulation)
 
 ## Live Demo
-- [View Live on GitHub Pages](https://github.io)
+- [View Live on GitHub Pages](https://nickquinn2036.github.io/Library-Project---TOP/)
 
 ## Acknowledgments
 - Project specification by [The Odin Project](https://www.theodinproject.com/lessons/node-path-javascript-library)
